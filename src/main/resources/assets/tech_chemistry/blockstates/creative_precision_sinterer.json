@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tech_chemistry:block/creative_precision_sinterer"
+    },
+    "facing=east": {
+      "model": "tech_chemistry:block/creative_precision_sinterer",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tech_chemistry:block/creative_precision_sinterer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tech_chemistry:block/creative_precision_sinterer",
+      "y": 270
+    }
+  }
+}

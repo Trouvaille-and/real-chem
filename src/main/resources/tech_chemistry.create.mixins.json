@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "tech.chemistry.compat.create.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "tech.chemistry.compat.create.mixin.CreateCompatibilityPlugin",
+  "mixins": [
+    "CreateFluidTankMixin",
+    "CreateFluidNetworkMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

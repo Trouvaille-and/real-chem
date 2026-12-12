@@ -1,0 +1,36 @@
+id	tier	melt_c	boil_atm_c	critical_c	critical_kpa	min_liquid_kpa	min_solid_kpa
+# Celsius temperature overrides. Blank fields inherit the tier or dedicated diagram.
+water	LIQUID	0	100	226.85	100000		
+formic_acid	LIQUID	8.4	100.8				
+hydrogen_peroxide	LIQUID	-0.43	100				
+sulfuric_acid	LIQUID	10.3	337				
+nitric_acid	LIQUID	-42	83				
+phosphoric_acid	LIQUID	42.35	158				
+silicon_tetrachloride	LIQUID	-69	57.6				
+phosphorus_trichloride	LIQUID	-93.6	76.1				
+bromine	LIQUID	-7.2	58.8				
+gallium	SOLID	29.76					
+helium	CRYOGENIC	-271.65	-268.93			250	2500
+hydrogen	CRYOGENIC	-259.34	-252.87				
+nitrogen	CRYOGENIC	-210.01	-195.81				
+oxygen	CRYOGENIC	-218.82	-182.95				
+argon	CRYOGENIC	-189.35	-185.85				
+iron	HIGH_MELTING						
+glass	HIGH_MELTING						
+silicon_dioxide	HIGH_MELTING						
+nickel	HIGH_MELTING						
+cobalt	HIGH_MELTING						
+chromium	HIGH_MELTING						
+titanium	HIGH_MELTING						
+zirconium	HIGH_MELTING						
+hafnium	HIGH_MELTING						
+platinum	HIGH_MELTING						
+rhodium	HIGH_MELTING						
+aluminum_oxide	REFRACTORY						
+molybdenum	REFRACTORY						
+tungsten	REFRACTORY						
+tantalum	REFRACTORY						
+niobium	REFRACTORY						
+rhenium	REFRACTORY						
+osmium	REFRACTORY						
+iridium	REFRACTORY						

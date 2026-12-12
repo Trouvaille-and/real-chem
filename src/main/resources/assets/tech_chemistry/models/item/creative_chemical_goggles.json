@@ -1,0 +1,25 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tech_chemistry:item/creative_chemical_goggles"
+  },
+  "display": {
+    "head": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        -0.25,
+        -7.6
+      ],
+      "scale": [
+        0.82,
+        0.76,
+        0.82
+      ]
+    }
+  }
+}

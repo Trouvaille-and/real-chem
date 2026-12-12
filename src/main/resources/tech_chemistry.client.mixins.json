@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "tech.chemistry.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CreativeInventorySectionsMixin",
+    "RadiationItemMixin",
+    "RadiationDropMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

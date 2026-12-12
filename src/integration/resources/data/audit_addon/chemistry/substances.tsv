@@ -1,0 +1,2 @@
+id	name_zh	formula	reactor_phase	charge	atom_counts	color_rgb	tags
+audit_ice	测试晶体	H2O	solid	0	H:2;O:1	AABBCC	test

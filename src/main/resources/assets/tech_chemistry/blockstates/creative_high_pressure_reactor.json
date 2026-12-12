@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tech_chemistry:block/creative_high_pressure_reactor"
+    },
+    "facing=east": {
+      "model": "tech_chemistry:block/creative_high_pressure_reactor",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tech_chemistry:block/creative_high_pressure_reactor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tech_chemistry:block/creative_high_pressure_reactor",
+      "y": 270
+    }
+  }
+}

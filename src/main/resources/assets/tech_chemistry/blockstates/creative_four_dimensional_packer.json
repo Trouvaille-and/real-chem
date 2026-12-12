@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"tech_chemistry:block/creative_four_dimensional_packer"},"facing=east":{"model":"tech_chemistry:block/creative_four_dimensional_packer","y":90},"facing=south":{"model":"tech_chemistry:block/creative_four_dimensional_packer","y":180},"facing=west":{"model":"tech_chemistry:block/creative_four_dimensional_packer","y":270}}}

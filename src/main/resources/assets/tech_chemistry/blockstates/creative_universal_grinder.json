@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"tech_chemistry:block/creative_universal_grinder"},"facing=east":{"model":"tech_chemistry:block/creative_universal_grinder","y":90},"facing=south":{"model":"tech_chemistry:block/creative_universal_grinder","y":180},"facing=west":{"model":"tech_chemistry:block/creative_universal_grinder","y":270}}}
