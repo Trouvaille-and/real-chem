@@ -13,6 +13,7 @@ modId="${mod_id}" #mandatory
 version="${mod_version}" #mandatory
 
 displayName="${mod_name}" #mandatory
+logoFile="real-icon.png"
 
 
 
